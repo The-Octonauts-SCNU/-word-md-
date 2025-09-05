@@ -1,0 +1,8 @@
+py脚本
+第一步, 从docx文件当中提取到图片并且存放在media文件夹的media文件夹当中(docx_to_markdown.py)
+第二步, 将md文件当中的html格式的字符删除(markdown_cleaner.py)
+第三步, 将这个md文件的代码块进行修正为一个一个确定的代码格式(markdown_repair.py)
+第四步, 将这个md文件的错误标题一个一个修正(markdown_setting.py)
+第五步, 将这个md文件进行分块, 这里默认是根据二级标题进行分块(markdown_split.py)
+
+使用的类似格式:python D:\python\markdown_improved\main.py E:\TestProgram\STM32_FreeRTOS学习.docx E:\TestProgram
